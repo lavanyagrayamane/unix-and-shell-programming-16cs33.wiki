@@ -7,3 +7,10 @@ commond description:The fuser commond is a very smart unix utility used to find 
 commond with options
       -n space
 Select a different name space. The name spaces file (file names, the default), udp (local UDP ports), and tcp (local TCP ports) are supported. For ports, either the port number or the symbolic name can be specified. If there is no ambiguity, the shortcut notation name/Ispace (e.g. 80/tcp ) can be used.
+   -s
+Silent operation. -u and -v are ignored in this mode. -a must not be used with -s.
+
+-signal
+Use the specified signal instead of SIGKILL when killing processes. Signals can be specified either by name (e.g. -HUP) or by number (e.g. -1). This option is silently ignored if the -k option is not used.
+-u
+Append the user name of the process owner to each PID.
