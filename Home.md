@@ -4,3 +4,6 @@ commond description:The fuser commond is a very smart unix utility used to find 
                     a socket.It also gives information about the user owning the process and the type of access.The fuser 
                     tool displays the process id(PID) of every process using the specified files or file systems.
   
+commond with options
+      -n space
+Select a different name space. The name spaces file (file names, the default), udp (local UDP ports), and tcp (local TCP ports) are supported. For ports, either the port number or the symbolic name can be specified. If there is no ambiguity, the shortcut notation name/Ispace (e.g. 80/tcp ) can be used.
